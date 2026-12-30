@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md-link-guard"
+version = "1.0.0"
+description = "Find broken links in your Markdown before your readers do. Offline checker for relative file links, images and heading anchors. CI-friendly exit codes."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["markdown", "link-checker", "documentation", "cli", "ci"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Documentation",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+md-link-guard = "md_link_guard.cli:main"
+mlg = "md_link_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
